@@ -31,13 +31,13 @@
         проверка: `git show --stat HEAD` — три файла, без build/ и expenses.json
 - [x] 1.10 команда month: сумма только за текущий месяц
         проверка: сумма month ≤ сумма report; итог month = сумма только ноябрьских записей
-- [ ] 1.11 пересобрать exe с командой month
+- [x] 1.11 пересобрать exe с командой month
         проверка: `completed successfully`, LastWriteTime exe новее expenses.py
-- [ ] 1.12 проверить сборку
+- [x] 1.12 проверить сборку
         проверка: `dist\expenses.exe month` печатает ту же сумму, что `python expenses.py month`
-- [ ] 1.13 дописать month в SPEC.md (сценарий №3)
+- [x] 1.13 дописать month в SPEC.md (сценарий №3)
         проверка: `Select-String -Path SPEC.md -Pattern "month"` находит строку
-- [ ] 1.14 коммит итерации 1
+- [x] 1.14 коммит итерации 1
         проверка: `git show --stat HEAD` — expenses.py, SPEC.md, PLAN.md, .gitignore
 
 ---
