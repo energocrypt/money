@@ -4,9 +4,11 @@ from datetime import date
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
 
-DATA = Path(__file__).parent / "expenses.json"
+BASE = Path(sys.executable).parent if getattr(sys, "frozen", False) \
+else Path(__file__).parent
+DATA = BASE / "expenses.json"
 
-
+    
 def load():
     if not DATA.exists():
         return []

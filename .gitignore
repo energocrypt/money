@@ -1,6 +1,13 @@
-expenses.json 
+﻿expenses.json 
 __pycache__/ 
 .venv/build/
 dist/
 *.spec
+.envbuild/
+dist/
+*.spec
+build/
+expenses.json
+.venv/
+__pycache__/
 .env
